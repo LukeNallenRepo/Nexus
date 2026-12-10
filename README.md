@@ -225,4 +225,4 @@ NEXUS
 Project Intelligence & Source of Truth Engine
 
 Part of the AI Master ecosystem.
-Author: Luke Nallen.2
+Author: Luke Nallen.
